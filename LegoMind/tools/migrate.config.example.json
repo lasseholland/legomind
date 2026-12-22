@@ -1,0 +1,4 @@
+{
+  "old": { "url": "https://OLDREF.supabase.co", "anonKey": "OLD anon / publishable key", "email": "admin@example.com", "password": "password of an admin in the OLD project" },
+  "new": { "url": "https://NEWREF.supabase.co", "anonKey": "NEW anon / publishable key", "email": "admin@example.com", "password": "password of an admin in the NEW project" }
+}
