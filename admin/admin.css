@@ -92,3 +92,10 @@
 .sidebar .tab:not(.active),.pv-btn:not(.on),.pb-lang:not(.on){background:transparent}
 .sidebar .tab{border-color:transparent;width:100%;text-align:left;font-family:inherit}
 #folder{opacity:.7}
+.pb-list-item{border:1px solid #ffffff1f;border-radius:12px;padding:12px;margin-bottom:10px}
+#visual-editor .pb-field{margin-bottom:12px}
+#visual-editor{display:block}
+#visual-editor .pb-langbar{margin-bottom:14px}
+#page-texts{margin-bottom:14px}
+#page-texts h4{margin:14px 0 8px}
+.content-grid[hidden]{display:none}

@@ -71,7 +71,7 @@
       <section class="hero">
         <div class="wrap hero-grid">
           <div>
-            <span class="status reveal"><span class="dot"></span><span class="mono">TARTU · FLL · ROBOTEX · WRO</span></span>
+            <span class="status reveal"><span class="dot"></span><span class="mono">${U.hero.badge}</span></span>
             <h1 class="reveal">Lego<span class="accent">Mind</span></h1>
             <p class="hero-lead reveal">${U.hero.lead}</p>
             <div class="hero-actions reveal">
@@ -82,9 +82,9 @@
           <div class="hero-visual reveal">
             <div class="hero-frame">
               <div class="scanline"></div>
-              <img src="${IMG('9ef28cb3.jpg')}" alt="${U.hero.imgAlt}">
+              <img src="${IMG(D.home.heroImg)}" alt="${U.hero.imgAlt}">
               <div class="hero-tag">
-                <span class="mono">FLL UNEARTHED · 2025/2026</span>
+                <span class="mono">${U.hero.season}</span>
                 <span class="mono">${U.hero.tag2}</span>
               </div>
             </div>
@@ -95,8 +95,8 @@
 
       <section class="wrap">
         <div class="stats reveal">
-          <div class="stat"><div class="stat-num" data-count="6">0</div><span class="mono">${U.stats[0]}</span></div>
-          <div class="stat"><div class="stat-num"><span data-count="6">0</span><sup>+1</sup></div><span class="mono">${U.stats[1]}</span></div>
+          <div class="stat"><div class="stat-num" data-count="${D.home.seasons}">0</div><span class="mono">${U.stats[0]}</span></div>
+          <div class="stat"><div class="stat-num"><span data-count="${D.home.members}">0</span><sup>+1</sup></div><span class="mono">${U.stats[1]}</span></div>
           <div class="stat"><div class="stat-num" data-count="${D.awards.length}">0</div><span class="mono">${U.stats[2]}</span></div>
           <div class="stat"><div class="stat-num" data-count="2020">0</div><span class="mono">${U.stats[3]}</span></div>
         </div>
@@ -105,8 +105,8 @@
       <section class="section" id="about">
         <div class="wrap about-grid">
           <figure class="about-photo reveal" style="margin:0">
-            <img src="${IMG('39f82594.jpg')}" alt="${U.about.imgAlt}" loading="lazy">
-            <figcaption class="mono">// LEGOMIND IN ACTION</figcaption>
+            <img src="${IMG(D.home.aboutImg)}" alt="${U.about.imgAlt}" loading="lazy">
+            <figcaption class="mono">${U.about.caption}</figcaption>
           </figure>
           <div>
             <span class="eyebrow reveal">${U.about.eyebrow}</span>
@@ -327,9 +327,9 @@
     kontakt() {
       const S = D.socials, C = U.contact;
       const soc = [
-        ['YouTube', '@TVK.LegoMind', S.youtube, I.youtube],
-        ['Instagram', '@legomind.tvk', S.instagram, I.instagram],
-        ['TikTok', '@legomindofficial', S.tiktok, I.tiktok]
+        ['YouTube', S.youtubeHandle, S.youtube, I.youtube],
+        ['Instagram', S.instagramHandle, S.instagram, I.instagram],
+        ['TikTok', S.tiktokHandle, S.tiktok, I.tiktok]
       ];
       return `<section class="page wrap">
         ${head(C.eyebrow, C.title, C.lead)}
