@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LegoMind | FLL robootikatiim | Tartu</title>
+  <meta name="description" content="LegoMind on Tartu robootikatiim, kes võistleb FLL-il, Robotexil, WRO-l ja DeltaX-il alates 2020. aastast.">
+  <meta name="theme-color" content="#05080f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LegoMind">
+  <meta property="og:title" content="LegoMind | FLL robootikatiim | Tartu">
+  <meta property="og:description" content="Tartu robootikatiim LegoMind — FLL, Robotex, WRO ja DeltaX alates 2020. aastast.">
+  <meta property="og:image" content="img/9ef28cb3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/347280c7.png">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Liigu põhisisu juurde</a>
+  <canvas id="neural" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-left">
+    <button class="nav-back" id="navBack" type="button" aria-label="Tagasi" title="Tagasi" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <a href="#/" class="brand" aria-label="LegoMind avaleht">
+      <span class="brand-chip"><img src="img/347280c7.png" alt="LegoMind logo" width="34" height="34"></span>
+      <span class="brand-name">Lego<b>Mind</b></span>
+    </a>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="Peamenüü">
+      <a href="#/" data-route="">Kodu</a>
+      <a href="#/tiim" data-route="tiim">Tiim</a>
+      <a href="#/uudised" data-route="uudised">Uudised</a>
+      <a href="#/unearthed" data-route="unearthed">FLL Unearthed</a>
+      <a href="#/voistlused" data-route="voistlused">Võistlused</a>
+      <a href="#/auhinnad" data-route="auhinnad">Auhinnad</a>
+      <a href="#/sargid" data-route="sargid">Särgid</a>
+      <a href="#/kontakt" data-route="kontakt" class="nav-cta">Kontakt</a>
+      <div class="lang-switch in-menu" data-langswitch role="group" aria-label="Vali keel"><a href="#/" data-lang="et" lang="et">ET</a><a href="#/en/" data-lang="en" lang="en">EN</a><a href="#/ru/" data-lang="ru" lang="ru">RU</a></div>
+    </nav>
+    <div class="lang-switch top" data-langswitch role="group" aria-label="Vali keel"><a href="#/" data-lang="et" lang="et">ET</a><a href="#/en/" data-lang="en" lang="en">EN</a><a href="#/ru/" data-lang="ru" lang="ru">RU</a></div>
+    <button class="burger" id="burger" type="button" aria-label="Ava menüü" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="app" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Lego<b>Mind</b></span>
+        <p class="mono" id="footerTag">// LegoMind since 2020 · Tartu, Eesti</p>
+      </div>
+      <div class="footer-links" id="footerSocials"></div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
