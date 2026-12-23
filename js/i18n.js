@@ -11,7 +11,7 @@ window.LM_UI = {
     latest: { eyebrow: '03 — Uudised', title: 'Viimased uudised', all: 'Kõik uudised' },
     yt: { eyebrow: '04 — UUSIM YOUTUBE VIDEO', title: 'Vaata meie videosid YouTube’is', sub: 'Võistlused, robotid ja kõik muu — @TVK.LegoMind', cta: 'Ava kanal' },
     readMore: 'Loe edasi',
-    team: { eyebrow: 'Tiim', title: 'Meid on 6 + 1 <span class="grad">ühist eesmärki</span>', lead: 'Kuus liiget ja üks juhendaja. Igaühel oma roll — koos üks tiim.', mentor: 'JUHENDAJA' },
+    team: { eyebrow: 'Tiim', title: 'Meid on 6 + 1 <span class="grad">nagu 67</span>', lead: 'Kuus liiget ja üks juhendaja. Igaühel oma roll — koos üks tiim.', mentor: 'JUHENDAJA' },
     news: { eyebrow: 'Uudised', title: 'Uudised', lead: 'Siit leiad kõik uudised — millega tegeleme, mis võistlustel käisime ja palju muud.', back: 'Tagasi uudistesse', recent: 'Hiljutised postitused', scores: 'Robotimängu punktid' },
     unearthed: { eyebrow: 'FLL 2026', title: 'Kuhu minna <span class="grad">tahad?</span>', lead: 'Siit leiad infot nii meie roboti kui ka projekti kohta.',
       karlTag: '// 01 PROJEKT', karlDesc: 'Arheoloogide uusim kolleeg ei küsi kohvipause ega kurda poriste saabaste üle. 21. sajandi nutikas väljakaevamisrobot.', karlCta: 'Vaata projekti', karlAlt: 'Kaevur-Karli 3D mudel',
