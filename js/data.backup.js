@@ -304,7 +304,10 @@ window.LM = {
     "youtube": "https://www.youtube.com/@TVK.LegoMind",
     "instagram": "https://www.instagram.com/legomind.tvk/",
     "tiktok": "https://www.tiktok.com/@legomindofficial",
-    "email": "legomind.tvk@gmail.com"
+    "email": "legomind.tvk@gmail.com",
+    "youtubeHandle": "@TVK.LegoMind",
+    "instagramHandle": "@legomind.tvk",
+    "tiktokHandle": "@legomindofficial"
   },
   "about": [
     {
@@ -1189,5 +1192,11 @@ window.LM = {
         "aa26e7db.png"
       ]
     }
-  ]
+  ],
+  "home": {
+    "heroImg": "9ef28cb3.jpg",
+    "aboutImg": "39f82594.jpg",
+    "seasons": 6,
+    "members": 6
+  }
 };

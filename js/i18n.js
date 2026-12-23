@@ -57,7 +57,7 @@ window.LM_UI = {
     "readMore": "Loe edasi",
     "team": {
       "eyebrow": "Tiim",
-      "title": "Meid on 6 + 1 <span class=\"grad\">ühist eesmärki</span>",
+      "title": "Meid on 6 + 1 <span class=\"grad\">nagu 67</span>",
       "lead": "Kuus liiget ja üks juhendaja. Igaühel oma roll — koos üks tiim.",
       "mentor": "JUHENDAJA"
     },
