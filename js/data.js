@@ -115,9 +115,7 @@ window.LM = {
       },
       "problems": {
         "et": [
-          "Nahkhiirtele",
-          "Sääskedele",
-          "Ööliblikatele"
+          "Toast välja kumav tehisvalgus häirib öise eluviisiga imetajaid, putukaid ja linde."
         ],
         "en": [
           "time-consuming",
@@ -136,15 +134,14 @@ window.LM = {
         "ru": "Решение"
       },
       "solutionTitle": {
-        "et": "Meie klaas on...",
+        "et": "RIG",
         "en": "A smart excavation robot: Kaevur-Karl",
         "ru": "Умный робот для раскопок: Kaevur-Karl"
       },
       "solution": {
         "et": [
-          "RIG on tark klaas või aknakatte, mis suudab vastavalt väljast tulevale valgusele enda läbi paistvust muuta.",
-          "See muudab ka valguse lainepikkust, mis muudab välja mineva valguse punaseks mida suur osa imetajaid ei näe",
-          "Sisse tulev valgus ei muutu ja jääb samaks ükskõik, kas välja minev valgus on punane."
+          "Tark aknaklaas, mis oleks tavaline aknaklaas päevasel ajal, lastes läbi kõik lainepikkused. Pimedal ajal muutuks tumepunaseks, et mitte häirida öise eluviisiga tegutsejaid.",
+          "Kuidas see toimib?  Aknaklaasi sisseehitatud UV-kiirguse mõõtja jälgib, millal on õues ere või pime, kui UV-mõõtja ei tuvasta UV-kiirgust muudab aknaklaas oma lainepikkust  (725nm+)."
         ],
         "en": [
           "Kaevur-Karl (“Karl the Digger”) is a smart excavation robot designed for digging archaeological test pits.",
