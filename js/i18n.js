@@ -7,7 +7,7 @@ window.LM_UI = {
       "": "Kodu",
       "tiim": "Tiim",
       "uudised": "Uudised",
-      "unearthed": "FLL Unearthed",
+      "unearthed": "FLL Bioglow",
       "voistlused": "Võistlused",
       "auhinnad": "Auhinnad",
       "sargid": "Särgid",
