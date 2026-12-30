@@ -301,24 +301,24 @@ window.LM = {
       "cards": {
         "card1": {
           "title": {
-            "et": "Meie statistika",
-            "en": "Our statistics",
-            "ru": "Наша статистика"
+            "et": "Meie statistika ja robotimängu skoorer",
+            "en": "Our statistics and robot game scorer",
+            "ru": "Наш счетчик статистики и игры с роботом"
           },
           "tag": {
             "et": ""
           },
           "description": {
-            "et": "Siin on meie robotimängude katsete punktide statistika.",
-            "en": "Here are the statistics for our robot game test scores.",
-            "ru": "Вот статистика баллов наших тестов игр с роботами."
+            "et": "Siin on meie robotimängude katsete punktide statistika koos skooreriga",
+            "en": "Here are the statistics for our robot game test scores, along with the scorer.",
+            "ru": "Вот статистика баллов наших тестов игр с роботами вместе с системой подсчета баллов."
           },
           "cta": {
             "et": "Mine",
             "en": "Go",
             "ru": "Начать"
           },
-          "image": "mya35zxs-screenshot-from-2026-12-30-14-02-57.png",
+          "image": "myaeotj9-screenshot-from-2026-12-30-19-23-36.png",
           "href": "stat"
         },
         "card2": {
