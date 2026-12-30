@@ -183,15 +183,17 @@ async function connect() {
     const loaded = parse(await (await (await js.getFileHandle('data.js')).getFile()).text());
     const texts = parse(await (await (await js.getFileHandle('i18n.js')).getFile()).text());
     if (dirty && !confirm('Salvestamata muudatused lähevad kaduma. Jätkan?')) return;
-    dir = picked; data = loaded; loadUi(texts); index = -1; markDirty(false); renderList(); renderForm();
+    dir = picked; data = loaded; loadUi(texts); snapshotTexts(); index = -1; markDirty(false); renderList(); renderForm();
     $('folder').textContent = 'Kaust: ' + dir.name;
   } catch (e) { if (e.name !== 'AbortError') alert('See pole LegoMind kaust (js/data.js puudub või on vigane). ' + e.message); }
 }
 async function save() {
   try {
+    await autoTranslate();
     const text = output();
     const files = { 'data.js': text, 'i18n.js': uiText() };
     if (!dir) {
+      alert('HTML-lehtede uuendamiseks vali enne veebilehe kaust.');
       for (const [name, body] of Object.entries(files)) h('a', { href: URL.createObjectURL(new Blob([body], { type: 'text/javascript' })), download: name }).click();
       markDirty(false); return alert('Aseta allalaaditud data.js ja i18n.js kausta js/ (asenda vanad).');
     }
@@ -200,6 +202,10 @@ async function save() {
       const previous = await (await (await js.getFileHandle(name)).getFile()).text();
       await write(js, name.replace('.js', '.backup.js'), previous);
       await write(js, name, body);
+    }
+    for (const [path, html] of Object.entries(buildSite(data, JSON.parse(uiText().slice(15, -2))))) {
+      const [sub, name] = path.includes('/') ? path.split('/') : [null, path];
+      await write(sub ? await dir.getDirectoryHandle(sub, { create: true }) : dir, name, html);
     }
     markDirty(false);
   } catch (e) { alert('Salvestamine ebaõnnestus: ' + e.message); }

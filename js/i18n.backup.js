@@ -166,7 +166,7 @@ window.LM_UI = {
       "": "Home",
       "tiim": "Team",
       "uudised": "News",
-      "unearthed": "FLL Unearthed",
+      "unearthed": "FLL Bioglow",
       "voistlused": "Competitions",
       "auhinnad": "Awards",
       "sargid": "Shirts",
@@ -216,7 +216,7 @@ window.LM_UI = {
     "readMore": "Read more",
     "team": {
       "eyebrow": "Team",
-      "title": "Six members. <span class=\"grad\">One team.</span>",
+      "title": "We are 6 + 1 <span class=\"grad\">like 67</span>",
       "lead": "Six members and one coach. Everyone has their own role — together we’re one team.",
       "mentor": "COACH"
     },
@@ -325,7 +325,7 @@ window.LM_UI = {
       "": "Главная",
       "tiim": "Команда",
       "uudised": "Новости",
-      "unearthed": "FLL Unearthed",
+      "unearthed": "FLL Bioglow",
       "voistlused": "Соревнования",
       "auhinnad": "Награды",
       "sargid": "Футболки",
@@ -375,7 +375,7 @@ window.LM_UI = {
     "readMore": "Читать далее",
     "team": {
       "eyebrow": "Команда",
-      "title": "Шесть участников. <span class=\"grad\">Одна команда.</span>",
+      "title": "Нас 6 + 1 <span class=\"grad\">как 67</span>",
       "lead": "Шесть участников и один наставник. У каждого своя роль — вместе мы одна команда.",
       "mentor": "НАСТАВНИК"
     },

@@ -1,6 +1,5 @@
 <!DOCTYPE html>
-<html lang="et">
-<head>
+<html lang="et"><head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>LegoMind | FLL robootikatiim | Tartu</title>
@@ -14,11 +13,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/347280c7.png">
   <link rel="preconnect" href="https://api.fontshare.com">
-  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;f[]=satoshi@400,500,700&amp;display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Onest:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+<script>if(location.hash.startsWith('#/')){const p=location.hash.slice(2).split('/').filter(Boolean),l=['en','ru'].includes(p[0])?p.shift()+'/':'';location.replace('/'+l+p.join('-'))}</script>
 </head>
 <body>
   <a class="skip-link" href="#app">Liigu põhisisu juurde</a>
@@ -27,28 +27,139 @@
 
   <header class="nav" id="nav">
     <div class="nav-left">
-    <button class="nav-back" id="navBack" type="button" aria-label="Tagasi" title="Tagasi" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-    <a href="#/" class="brand" aria-label="LegoMind avaleht">
+    <button class="nav-back" id="navBack" type="button" aria-label="Tagasi" title="Tagasi" hidden=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+    <a href="/" class="brand" aria-label="LegoMind avaleht">
       <span class="brand-chip"><img src="img/347280c7.png" alt="LegoMind logo" width="34" height="34"></span>
       <span class="brand-name">Lego<b>Mind</b></span>
     </a>
     </div>
     <nav class="nav-links" id="navLinks" aria-label="Peamenüü">
-      <a href="#/" data-route="">Kodu</a>
-      <a href="#/tiim" data-route="tiim">Tiim</a>
-      <a href="#/uudised" data-route="uudised">Uudised</a>
-      <a href="#/unearthed" data-route="unearthed">FLL Unearthed</a>
-      <a href="#/voistlused" data-route="voistlused">Võistlused</a>
-      <a href="#/auhinnad" data-route="auhinnad">Auhinnad</a>
-      <a href="#/sargid" data-route="sargid">Särgid</a>
-      <a href="#/kontakt" data-route="kontakt" class="nav-cta">Kontakt</a>
-      <div class="lang-switch in-menu" data-langswitch role="group" aria-label="Vali keel"><a href="#/" data-lang="et" lang="et">ET</a><a href="#/en/" data-lang="en" lang="en">EN</a><a href="#/ru/" data-lang="ru" lang="ru">RU</a></div>
+      <a href="/" data-route="" class="active">Kodu</a>
+      <a href="/tiim" data-route="tiim">Tiim</a>
+      <a href="/uudised" data-route="uudised">Uudised</a>
+      <a href="/unearthed" data-route="unearthed">FLL Bioglow</a>
+      <a href="/voistlused" data-route="voistlused">Võistlused</a>
+      <a href="/auhinnad" data-route="auhinnad">Auhinnad</a>
+      <a href="/sargid" data-route="sargid">Särgid</a>
+      <a href="/kontakt" data-route="kontakt" class="nav-cta">Kontakt</a>
+      <a href="/veel-tegemisi" data-route="veel-tegemisi">Veel meie tegemisi</a><div class="lang-switch in-menu" data-langswitch="" role="group" aria-label="Vali keel"><a href="/" data-lang="et" lang="et" class="on">ET</a><a href="/en/" data-lang="en" lang="en">EN</a><a href="/ru/" data-lang="ru" lang="ru">RU</a></div>
     </nav>
-    <div class="lang-switch top" data-langswitch role="group" aria-label="Vali keel"><a href="#/" data-lang="et" lang="et">ET</a><a href="#/en/" data-lang="en" lang="en">EN</a><a href="#/ru/" data-lang="ru" lang="ru">RU</a></div>
+    <div class="lang-switch top" data-langswitch="" role="group" aria-label="Vali keel"><a href="/" data-lang="et" lang="et" class="on">ET</a><a href="/en/" data-lang="en" lang="en">EN</a><a href="/ru/" data-lang="ru" lang="ru">RU</a></div>
     <button class="burger" id="burger" type="button" aria-label="Ava menüü" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
   </header>
 
-  <main id="app" tabindex="-1" aria-live="polite"></main>
+  <main id="app" tabindex="-1" aria-live="polite">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <span class="status"><span class="dot"></span><span class="mono">TARTU · FLL · ROBOTEX · WRO</span></span>
+            <h1 class="">Lego<span class="accent">Mind</span></h1>
+            <p class="hero-lead">Me oleme tiim LegoMind. Osaleme erinevatel robootika võistlustel <strong>(FLL, Robotex jm)</strong>. Oleme võistelnud juba <strong>6 hooaega!</strong></p>
+            <div class="hero-actions">
+              <a href="#about" class="btn btn-primary" data-scroll="">Vaata edasi! <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+              <a href="/tiim" class="btn btn-ghost">Tutvu tiimiga</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <div class="scanline"></div>
+              <img src="img/9ef28cb3.jpg" alt="LegoMind tiim FLL Unearthed eelvoorul medalitega">
+              <div class="hero-tag">
+                <span class="mono">FLL UNEARTHED · 2025/2026</span>
+                <span class="mono">LÕUNA-EESTI MEISTER</span>
+              </div>
+            </div>
+            <div class="hero-orbit"><img src="img/347280c7.png" alt="LegoMind logo"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <div class="stats">
+          <div class="stat"><div class="stat-num" data-count="6">6</div><span class="mono">HOOAEGA</span></div>
+          <div class="stat"><div class="stat-num"><span data-count="6">6</span><sup>+1</sup></div><span class="mono">LIIGET + JUHENDAJA</span></div>
+          <div class="stat"><div class="stat-num" data-count="15">15</div><span class="mono">AUHINDA</span></div>
+          <div class="stat"><div class="stat-num" data-count="2020">2020</div><span class="mono">ALATES</span></div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap about-grid">
+          <figure class="about-photo" style="margin:0">
+            <img src="img/39f82594.jpg" alt="LegoMind tiim võistlusel" loading="lazy">
+            <figcaption class="mono">// LEGOMIND IN ACTION</figcaption>
+          </figure>
+          <div>
+            <span class="eyebrow">01 — Meist</span>
+            <h2 class="" style="font-size:var(--text-2xl);font-weight:800;margin-top:14px">Kes me üldse oleme?</h2>
+            <div class="about-list">
+              
+                <div class="card about-item">
+                  <span class="idx">01</span>
+                  <div><h3>Meist</h3><p>Oleme grupp sõpru, kes osalevad FLL’i (FIRST LEGO League) võistlusel alates RePlay hooajast (2020). Meie tiim koosneb kuuest liikmest, kes alati üksteist toetavad ja probleemide korral koos lahendusi otsivad.</p></div>
+                </div>
+                <div class="card about-item">
+                  <span class="idx">02</span>
+                  <div><h3>Saavutused</h3><p>Oleme osalenud mitmes FLL-i finaalis (2021–2024). 2023. aasta finaalis saavutasime robotimängus 3. koha ning 2025. aasta finaalis Roboti disaini 2. karika (Robotimängu 3. koha). Unearthed (2025/2026) hooajal saavutasime Lõuna-Eesti Meistri karika ning robotimängu karika.</p></div>
+                </div>
+                <div class="card about-item">
+                  <span class="idx">03</span>
+                  <div><h3>Muud võistlused</h3><p>Oleme osalenud ka teistel robootika võistlustel, näiteks Robotexil ja robo-jalgpallis (Delta-X).</p></div>
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <div class="section-head"><div><span class="eyebrow">02 — Põhiväärtused</span><h2>Mis meid käivitab</h2></div></div>
+        <div class="values">
+          <div class="card hover hud value"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"></path></svg></div><span class="mono">01</span><h3>Loovus</h3></div><div class="card hover hud value"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 9 11l4 4 8-8M14 7h7v7"></path></svg></div><span class="mono">02</span><h3>Arenemine</h3></div><div class="card hover hud value"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6"></path></svg></div><span class="mono">03</span><h3>Hea tiimitöö</h3></div><div class="card hover hud value"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"></circle><circle cx="19" cy="5" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="m7.2 10.8 9.6-4.6M7.2 13.2l9.6 4.6"></path></svg></div><span class="mono">04</span><h3>Tiimitöö teiste tiimidega</h3></div>
+        </div>
+      </section>
+
+      <section class="section wrap">
+        <div class="section-head">
+          <div><span class="eyebrow">03 — Uudised</span><h2>Viimased uudised</h2></div>
+          <a href="/uudised" class="link-arrow">Kõik uudised <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        </div>
+        <div class="news-grid">
+    <a href="/uudised-fll-louna-eesti-eelvoor" class="card hover post">
+      <div class="post-img"><img src="img/447b4e5b.jpg" alt="FLL Lõuna-Eesti eelvoor" loading="lazy"></div>
+      <div class="post-body">
+        <span class="mono">6. veebruar 2026</span>
+        <h3>FLL Lõuna-Eesti eelvoor</h3>
+        <p>31. jaanuaril toimus Lõuna-Eesti eelvoor. Saavutasime robotimängus 1. koha, pälvisime robotimängu karika ning Lõuna-Eesti eelvooru meistri karika ja saime muidugi ka edasi finaali.</p>
+        <span class="link-arrow">Loe edasi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+      </div>
+    </a>
+    <a href="/uudised-morv-toas-101" class="card hover post">
+      <div class="post-img"><img src="img/3948ba7d.png" alt="Mõrv toas 101" loading="lazy"></div>
+      <div class="post-body">
+        <span class="mono">2. jaanuar 2026</span>
+        <h3>Mõrv toas 101</h3>
+        <p>Käisime põhiväärtuste arendamiseks kõik koos Escaper põgenemistoas.</p>
+        <span class="link-arrow">Loe edasi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+      </div>
+    </a>
+    <a href="/uudised-robotex-eelvoor" class="card hover post">
+      <div class="post-img"><img src="img/6f743ac1.png" alt="Robotex eelvoor" loading="lazy"></div>
+      <div class="post-body">
+        <span class="mono">6. november 2025</span>
+        <h3>Robotex eelvoor</h3>
+        <p>Homme (07.11) toimub Tallinnas TalTechi spordihoones Robotexi eelvoor, kus osaleme sumo võistlusel 4 tiimiga: LegoMind, Ei, LegoX, Mars123.</p>
+        <span class="link-arrow">Loe edasi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+      </div>
+    </a></div>
+      </section>
+
+      <section class="wrap" style="padding-bottom:110px">
+        <div class="card hud yt">
+          <div class="yt-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"></path></svg></div>
+          <div><span class="mono">04 — UUSIM YOUTUBE VIDEO</span><h3>Vaata meie videosid YouTube’is</h3><p>Võistlused, robotid ja kõik muu — @TVK.LegoMind</p></div>
+          <a href="https://www.youtube.com/@TVK.LegoMind" target="_blank" rel="noopener" class="btn btn-primary">Ava kanal <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        </div>
+      </section></main>
 
   <footer class="footer">
     <div class="footer-inner">
@@ -56,12 +167,12 @@
         <span class="brand-name">Lego<b>Mind</b></span>
         <p class="mono" id="footerTag">// LegoMind since 2020 · Tartu, Eesti</p>
       </div>
-      <div class="footer-links" id="footerSocials"></div>
+      <div class="footer-links" id="footerSocials"><a href="https://www.youtube.com/@TVK.LegoMind" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"></path></svg></a><a href="https://www.instagram.com/legomind.tvk/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.tiktok.com/@legomindofficial" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.7 7.7 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4Z"></path></svg></a><a href="mailto:legomind@legomind.ee" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></a></div>
     </div>
   </footer>
+  <div class="lightbox"><button type="button" aria-label="Sulge">×</button><img alt=""></div>
+  <div class="toast"></div>
+  <script src="js/site.js"></script>
 
-  <script src="js/data.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/app.js"></script>
-</body>
-</html>
+
+</body></html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="et"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Küsimusi? Võta meiega ühendust! | LegoMind</title>
+  <meta name="description" content="LegoMind on Tartu robootikatiim, kes võistleb FLL-il, Robotexil, WRO-l ja DeltaX-il alates 2020. aastast.">
+  <meta name="theme-color" content="#05080f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LegoMind">
+  <meta property="og:title" content="LegoMind | FLL robootikatiim | Tartu">
+  <meta property="og:description" content="Tartu robootikatiim LegoMind — FLL, Robotex, WRO ja DeltaX alates 2020. aastast.">
+  <meta property="og:image" content="img/9ef28cb3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/347280c7.png">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;f[]=satoshi@400,500,700&amp;display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Onest:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+<script>if(location.hash.startsWith('#/')){const p=location.hash.slice(2).split('/').filter(Boolean),l=['en','ru'].includes(p[0])?p.shift()+'/':'';location.replace('/'+l+p.join('-'))}</script>
+</head>
+<body>
+  <a class="skip-link" href="#app">Liigu põhisisu juurde</a>
+  <canvas id="neural" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav-left">
+    <button class="nav-back" id="navBack" type="button" aria-label="Tagasi" title="Tagasi" hidden=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+    <a href="/" class="brand" aria-label="LegoMind avaleht">
+      <span class="brand-chip"><img src="img/347280c7.png" alt="LegoMind logo" width="34" height="34"></span>
+      <span class="brand-name">Lego<b>Mind</b></span>
+    </a>
+    </div>
+    <nav class="nav-links" id="navLinks" aria-label="Peamenüü">
+      <a href="/" data-route="">Kodu</a>
+      <a href="/tiim" data-route="tiim">Tiim</a>
+      <a href="/uudised" data-route="uudised">Uudised</a>
+      <a href="/unearthed" data-route="unearthed">FLL Bioglow</a>
+      <a href="/voistlused" data-route="voistlused">Võistlused</a>
+      <a href="/auhinnad" data-route="auhinnad">Auhinnad</a>
+      <a href="/sargid" data-route="sargid">Särgid</a>
+      <a href="/kontakt" data-route="kontakt" class="nav-cta active">Kontakt</a>
+      <a href="/veel-tegemisi" data-route="veel-tegemisi">Veel meie tegemisi</a><div class="lang-switch in-menu" data-langswitch="" role="group" aria-label="Vali keel"><a href="/kontakt" data-lang="et" lang="et" class="on">ET</a><a href="/en/kontakt" data-lang="en" lang="en">EN</a><a href="/ru/kontakt" data-lang="ru" lang="ru">RU</a></div>
+    </nav>
+    <div class="lang-switch top" data-langswitch="" role="group" aria-label="Vali keel"><a href="/kontakt" data-lang="et" lang="et" class="on">ET</a><a href="/en/kontakt" data-lang="en" lang="en">EN</a><a href="/ru/kontakt" data-lang="ru" lang="ru">RU</a></div>
+    <button class="burger" id="burger" type="button" aria-label="Ava menüü" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="app" tabindex="-1" aria-live="polite"><section class="page wrap">
+        
+    <header class="page-head">
+      <span class="eyebrow">Kontakt</span>
+      <h1>Küsimusi? <span class="grad">Võta meiega ühendust!</span></h1>
+      <p>Võta meiega ühendust sotsiaalmeedias või kirjutades meile e-maili.</p>
+    </header>
+        <div class="contact-grid">
+          <div class="card hud contact-main">
+            <div><span class="eyebrow">Email</span></div>
+            <a href="mailto:legomind@legomind.ee" class="email">legomind@legomind.ee</a>
+            <div class="copy-row">
+              <a href="mailto:legomind@legomind.ee" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg> Kirjuta meile</a>
+              <button class="btn btn-ghost" id="copyEmail" data-mail="legomind@legomind.ee" data-done="Aadress kopeeritud"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg> Kopeeri aadress</button>
+            </div>
+          </div>
+          <div>
+            <span class="eyebrow" style="margin-bottom:16px">Sotsiaalmeedia</span>
+            <div class="social-list">
+              <a href="https://www.youtube.com/@TVK.LegoMind" target="_blank" rel="noopener" class="card hover social"><span class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"></path></svg></span><span><h3>YouTube</h3><span class="mono">@TVK.LegoMind</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://www.instagram.com/legomind.tvk/" target="_blank" rel="noopener" class="card hover social"><span class="s-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></span><span><h3>Instagram</h3><span class="mono">@legomind.tvk</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></a><a href="https://www.tiktok.com/@legomindofficial" target="_blank" rel="noopener" class="card hover social"><span class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.7 7.7 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4Z"></path></svg></span><span><h3>TikTok</h3><span class="mono">@legomindofficial</span></span><svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></a>
+            </div>
+          </div>
+        </div>
+      </section></main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Lego<b>Mind</b></span>
+        <p class="mono" id="footerTag">// LegoMind since 2020 · Tartu, Eesti</p>
+      </div>
+      <div class="footer-links" id="footerSocials"><a href="https://www.youtube.com/@TVK.LegoMind" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"></path></svg></a><a href="https://www.instagram.com/legomind.tvk/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.tiktok.com/@legomindofficial" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 2h-3.3v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 1 0 5.3 6.2V8.6a7.7 7.7 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.4Z"></path></svg></a><a href="mailto:legomind@legomind.ee" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg></a></div>
+    </div>
+  </footer>
+  <div class="lightbox"><button type="button" aria-label="Sulge">×</button><img alt=""></div>
+  <div class="toast"></div>
+  <script src="js/site.js"></script>
+
+
+</body></html>

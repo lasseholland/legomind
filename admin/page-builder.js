@@ -47,7 +47,7 @@ function createPreview(mount) {
   const menuBtn = el('button', { type: 'button', class: 'pv-btn pv-menu', text: '☰ Menüü', 'aria-pressed': 'false', onclick: () => { menuOpen = !menuOpen; syncMenuBtn(); post({ type: 'lm-preview-menu', open: menuOpen }); } });
   const devBtns = Object.entries(DEVICES).map(([key, d]) => el('button', { type: 'button', class: 'pv-btn' + (key === device ? ' on' : ''), 'data-dev': key, text: d.label, onclick: () => { device = key; devBtns.forEach(b => b.classList.toggle('on', b.dataset.dev === key)); layout(); } }));
   mount.replaceChildren(
-    el('div', { class: 'pv-bar' }, el('div', { class: 'pv-seg' }, devBtns), menuBtn, sizeLabel),
+    el('div', { class: 'pv-bar' }, el('div', { class: 'pv-seg' }, devBtns), sizeLabel),
     stage,
     el('p', { class: 'pv-note', text: 'Eelvaade näitab salvestamata mustandit päris veebilehe koodiga. Mobiilivaates saab kontrollida ka menüüd.' })
   );
@@ -76,10 +76,15 @@ function createPreview(mount) {
   addEventListener('resize', layout);
 
   return {
-    update(payload) {
-      latest = payload;
-      if (!started) { started = true; frame.src = new URL('../index.html?lmpreview=1', location.href).href; }
-      clearTimeout(timer); timer = setTimeout(flush, 180);
+    update({ page, originalSlug, lang }) {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        const draft = { ...data, pages: [...data.pages.filter(p => p.slug !== originalSlug && p.slug !== page.slug), page] };
+        const site = buildSite(draft, JSON.parse(uiText().slice(15, -2)));
+        const path = (lang === 'et' ? '' : lang + '/') + page.slug.replace(/\//g, '-') + '.html';
+        const base = new URL('../' + (lang === 'et' ? '' : lang + '/'), location.href).href;
+        if (site[path]) frame.srcdoc = site[path].replace('<head>', `<head><base href="${base}">`);
+      }, 250);
       layout();
     },
     layout
@@ -226,8 +231,8 @@ function createStudio({ builderMount, previewMount, onChange, upload, pageSlugs 
     return d;
   }
 
-  const cardBlank = () => ({ title: { et: 'Uus kaart', en: 'New card', ru: 'Новая карточка' }, tag: { et: '', en: '', ru: '' }, description: { et: 'Lühike kirjeldus.', en: 'Short description.', ru: 'Краткое описание.' }, cta: { et: 'Loe edasi', en: 'Read more', ru: 'Подробнее' }, image: '', href: '' });
-  const sectionBlank = () => ({ heading: { et: 'Uus alapealkiri', en: 'New section heading', ru: 'Новый подзаголовок' }, text: { et: ['Kirjuta siia tekst.'], en: ['Write your text here.'], ru: ['Напишите здесь текст.'] }, image: '', bullets: { et: [], en: [], ru: [] } });
+  const cardBlank = () => ({ title: { et: 'Uus kaart' }, tag: { et: '' }, description: { et: 'Lühike kirjeldus.' }, cta: { et: 'Loe edasi' }, image: '', href: '' });
+  const sectionBlank = () => ({ heading: { et: 'Uus alapealkiri' }, text: { et: ['Kirjuta siia tekst.'] }, image: '', bullets: { et: [] } });
 
   function langBar() {
     return el('div', { class: 'pb-langbar', role: 'group', 'aria-label': 'Redigeeritav keel' },

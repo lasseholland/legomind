@@ -4,13 +4,13 @@ window.LM = {
       "slug": "unearthed",
       "navTitle": {
         "et": "FLL Bioglow",
-        "en": "FLL Unearthed",
-        "ru": "FLL Unearthed"
+        "en": "FLL Bioglow",
+        "ru": "FLL Bioglow"
       },
       "eyebrow": {
         "et": "FLL 2026/2027",
-        "en": "FLL 2025/2026",
-        "ru": "FLL 2025/2026"
+        "en": "FLL 2026/2027",
+        "ru": "FLL 2026/2027"
       },
       "title": {
         "et": "Kuhu minna <span class=\"grad\">tahad?</span>",
@@ -26,13 +26,13 @@ window.LM = {
         "karl": {
           "title": {
             "et": "RIG",
-            "en": "Miner Karl",
-            "ru": "Шахтёр Карл"
+            "en": "RIG",
+            "ru": "RIG"
           },
           "description": {
             "et": "Meie lainepikkust muutev aknakatte või klaas.",
-            "en": "Our robot designed to assist archaeologists.",
-            "ru": "Наш робот-помощник археологов."
+            "en": "Our window covering or glass that changes wavelength.",
+            "ru": "Наше оконное покрытие или стекло, меняющее длину волны."
           },
           "tag": {
             "et": "INNOVATSIOONIPROJEKT",
@@ -50,12 +50,12 @@ window.LM = {
         "turbo": {
           "title": {
             "et": "Tartu Turbo 2.0",
-            "en": "Tartu Turbo",
-            "ru": "Tartu Turbo"
+            "en": "Tartu Turbo 2.0",
+            "ru": "Tartu Turbo 2.0"
           },
           "description": {
             "et": "Meie FLL-roboti ehitus ja programmeerimine.",
-            "en": "The design and programming of our FLL robot.",
+            "en": "Building and programming our FLL robot.",
             "ru": "Конструкция и программирование нашего робота FLL."
           },
           "tag": {
@@ -84,24 +84,24 @@ window.LM = {
       },
       "eyebrow": {
         "et": "Projekt · FLL Bioglow",
-        "en": "Project · FLL Unearthed",
-        "ru": "Проект · FLL Unearthed"
+        "en": "Project · FLL Bioglow",
+        "ru": "Проект · FLL Bioglow"
       },
       "title": {
         "et": "RIG",
-        "en": "Kaevur-<span class=\"grad\">Karl</span>",
-        "ru": "Kaevur-<span class=\"grad\">Karl</span>"
+        "en": "RIG",
+        "ru": "RIG"
       },
       "lead": {
         "et": "Uusim aknaklaas kaitseb loodust oma lainepikkust muutva tehnoloogiaga.",
-        "en": "Archaeologists’ newest colleague never asks for coffee breaks or complains about muddy boots. KAEVUR-KARL is a smart 21st-century excavation robot.",
-        "ru": "Новый коллега археологов не просит перерывов на кофе и не жалуется на грязные сапоги. KAEVUR-KARL — умный робот для раскопок XXI века."
+        "en": "The newest window glass protects nature with its wavelength-changing technology.",
+        "ru": "Новейшее оконное стекло защищает природу благодаря технологии, меняющей длину волны."
       },
       "image": "my0dedi1-istockphoto-2206131935-612x612.jpg",
       "alt": {
         "et": "RIG mudel",
-        "en": "3D model of Kaevur-Karl",
-        "ru": "3D-модель Kaevur-Karl"
+        "en": "RIG model",
+        "ru": "Модель RIG"
       },
       "problemEyebrow": {
         "et": "Probleem",
@@ -110,22 +110,18 @@ window.LM = {
       },
       "problemTitle": {
         "et": "Valge valgus on öösel kahjulik",
-        "en": "Archaeological test pits are …",
-        "ru": "Пробные раскопы (шурфы) …"
+        "en": "White light is harmful at night",
+        "ru": "Белый свет вреден ночью"
       },
       "problems": {
         "et": [
           "Toast välja kumav tehisvalgus häirib öise eluviisiga imetajaid, putukaid ja linde."
         ],
         "en": [
-          "time-consuming",
-          "physically exhausting",
-          "resource-intensive"
+          "Artificial light shining out of rooms disturbs nocturnal mammals, insects and birds."
         ],
         "ru": [
-          "занимают много времени",
-          "физически изматывают",
-          "требуют много ресурсов"
+          "Искусственный свет из окон мешает ночным млекопитающим, насекомым и птицам."
         ]
       },
       "solutionEyebrow": {
@@ -135,8 +131,8 @@ window.LM = {
       },
       "solutionTitle": {
         "et": "RIG",
-        "en": "A smart excavation robot: Kaevur-Karl",
-        "ru": "Умный робот для раскопок: Kaevur-Karl"
+        "en": "RIG",
+        "ru": "RIG"
       },
       "solution": {
         "et": [
@@ -144,18 +140,12 @@ window.LM = {
           "Kuidas see toimib?  Aknaklaasi sisseehitatud UV-kiirguse mõõtja jälgib, millal on õues ere või pime, kui UV-mõõtja ei tuvasta UV-kiirgust muudab aknaklaas oma lainepikkust  (725nm+)."
         ],
         "en": [
-          "Kaevur-Karl (“Karl the Digger”) is a smart excavation robot designed for digging archaeological test pits.",
-          "The robot uses specialised excavation tools and a range of sensors to detect and distinguish soil properties.",
-          "An integrated camera system scans the ground and analyses its composition and structure.",
-          "The robot is equipped with a precise and strong robotic arm that it uses to carry out controlled, accurate digging.",
-          "Thanks to its smart control system, Kaevur-Karl can adapt its techniques to the soil type and working conditions, ensuring efficient and safe excavation."
+          "Smart window glass that behaves like ordinary glass during the day, letting all wavelengths through. In the dark it turns deep red so that it does not disturb nocturnal creatures.",
+          "How does it work? A UV meter built into the glass monitors whether it is light or dark outside. When it detects no UV radiation, the glass changes its wavelength (725 nm+)."
         ],
         "ru": [
-          "Kaevur-Karl («Карл-копатель») — умный робот для раскопок, созданный для рытья археологических шурфов (пробных раскопов).",
-          "Робот использует специальные инструменты для раскопок и различные датчики для определения и различения свойств грунта.",
-          "Встроенная система камер сканирует грунт и анализирует его состав и структуру.",
-          "Робот оснащён точной и сильной роботизированной рукой, с помощью которой он выполняет контролируемые и аккуратные земляные работы.",
-          "Благодаря умной системе управления Kaevur-Karl может подстраивать приёмы работы под тип грунта и условия, обеспечивая эффективные и безопасные раскопки."
+          "Умное оконное стекло, которое днём работает как обычное и пропускает все длины волн. В темноте оно становится тёмно-красным, чтобы не мешать ночным обитателям.",
+          "Как это работает? Встроенный в стекло датчик УФ-излучения следит, светло на улице или темно. Если УФ-излучения нет, стекло меняет длину волны (725 нм+)."
         ]
       },
       "expertsEyebrow": {
@@ -180,24 +170,24 @@ window.LM = {
       },
       "eyebrow": {
         "et": "Robot · FLL Bioglow",
-        "en": "Robot · FLL Unearthed",
-        "ru": "Робот · FLL Unearthed"
+        "en": "Robot · FLL Bioglow",
+        "ru": "Робот · FLL Bioglow"
       },
       "title": {
         "et": "Tartu <span class=\"grad\">Turbo 2.0</span>",
-        "en": "Tartu <span class=\"grad\">Turbo</span>",
-        "ru": "Tartu <span class=\"grad\">Turbo</span>"
+        "en": "Tartu <span class=\"grad\">Turbo 2.0</span>",
+        "ru": "Tartu <span class=\"grad\">Turbo 2.0</span>"
       },
       "lead": {
         "et": "Tartu Turbo 2.0 on kompaktne. Tal on kergesti vahetatavad lisad. Ajuks on Spike Prime aju.",
-        "en": "Tartu Turbo is compact. It has easily swappable attachments. Its brain is a Spike Prime hub.",
-        "ru": "Tartu Turbo — компактный робот с легко заменяемыми насадками. Его «мозг» — Spike Prime."
+        "en": "Tartu Turbo 2.0 is compact. It has easily swappable attachments. Its brain is a Spike Prime hub.",
+        "ru": "Tartu Turbo 2.0 — компактный робот с легко заменяемыми насадками. Его «мозг» — Spike Prime."
       },
       "image": "e5db9a81.jpg",
       "alt": {
         "et": "Tartu Turbo 2.0 robot",
-        "en": "Tartu Turbo robot",
-        "ru": "Робот Tartu Turbo"
+        "en": "Tartu Turbo 2.0 robot",
+        "ru": "Робот Tartu Turbo 2.0"
       },
       "buildEyebrow": {
         "et": "Ehitus",
@@ -211,8 +201,8 @@ window.LM = {
       },
       "build": {
         "et": "Robot on kompaktne. 2 väikest ja 2 suurt mootorit. Kergesti vahetatavad lisad. Ajuks on Spike Prime aju, väljasõitudel kasutame pybricksi güro koos enda tehtud funktioonidega.",
-        "en": "The robot is compact: 2 small and 2 large motors, with easily swappable attachments. Its brain is a Spike Prime hub; on runs we use the gyro sensor, and in programming we use My Blocks and comments.",
-        "ru": "Робот компактный: 2 маленьких и 2 больших мотора, легко заменяемые насадки. Его «мозг» — хаб Spike Prime; в заездах мы используем гироскоп, а в программировании — My Blocks и комментарии."
+        "en": "The robot is compact, with 2 small and 2 large motors and easily swappable attachments. Its brain is a Spike Prime hub, and on runs we use the Pybricks gyro together with our own functions.",
+        "ru": "Робот компактный: 2 маленьких и 2 больших мотора, легко заменяемые насадки. Его «мозг» — Spike Prime, а в заездах мы используем гироскоп в Pybricks вместе с собственными функциями."
       },
       "specs": {
         "spec1": {
@@ -254,8 +244,8 @@ window.LM = {
         "spec4": {
           "value": {
             "et": "Funktioonid",
-            "en": "My Blocks",
-            "ru": "My Blocks"
+            "en": "Functions",
+            "ru": "Функции"
           },
           "label": {
             "et": "+ KOMMENTAARID",
@@ -276,8 +266,8 @@ window.LM = {
       },
       "program": {
         "et": "Kasutame güro funktioone, mis kiirendavad ja aeglustavad robotit sõidu alguses sujuvalt, mis väldib rataste libisemist. Kasutama ka kõikide liikumis funktioonide puhul PID kontrollerit.",
-        "en": "We use gyro My Blocks so the robot drives straight and turns more precisely. The program also includes comments.",
-        "ru": "Мы используем гироскопические My Blocks, чтобы робот ехал прямо и поворачивал точнее. В программу также добавлены комментарии."
+        "en": "We use gyro functions that accelerate and decelerate the robot smoothly, which prevents the wheels from slipping. All our movement functions also use a PID controller.",
+        "ru": "Мы используем функции с гироскопом, которые плавно разгоняют и тормозят робота, чтобы колёса не проскальзывали. Во всех функциях движения также используется ПИД-регулятор."
       },
       "runsTitle": {
         "et": "Väljasõidud",
@@ -295,6 +285,76 @@ window.LM = {
         }
       },
       "total": "530"
+    },
+    {
+      "slug": "veel-tegemisi",
+      "navTitle": {
+        "et": "Veel meie tegemisi",
+        "en": "More of what we do",
+        "ru": "Больше о нашей деятельности"
+      },
+      "title": {
+        "et": "Veel meie tegemisi",
+        "en": "More of what we do",
+        "ru": "Больше о нашей деятельности"
+      },
+      "cards": {
+        "card1": {
+          "title": {
+            "et": "Meie statistika",
+            "en": "Our statistics",
+            "ru": "Наша статистика"
+          },
+          "tag": {
+            "et": ""
+          },
+          "description": {
+            "et": "Siin on meie robotimängude katsete punktide statistika.",
+            "en": "Here are the statistics for our robot game test scores.",
+            "ru": "Вот статистика баллов наших тестов игр с роботами."
+          },
+          "cta": {
+            "et": "Mine",
+            "en": "Go",
+            "ru": "Начать"
+          },
+          "image": "mya35zxs-screenshot-from-2026-12-30-14-02-57.png",
+          "href": "stat"
+        },
+        "card2": {
+          "title": {
+            "et": "Sumo",
+            "en": "Sumo",
+            "ru": "Сумо"
+          },
+          "tag": {
+            "et": ""
+          },
+          "description": {
+            "et": "Siin on link meie korraldatud Tartu linna Lego sumo võistluse veebilehele.",
+            "en": "Here is a link to the website of the Lego Sumo Competition we organized in the city of Tartu.",
+            "ru": "Вот ссылка на веб-страницу организованного нами конкурса Lego Sumo в городе Тарту."
+          },
+          "cta": {
+            "et": "Mine",
+            "en": "Go",
+            "ru": "Начать"
+          },
+          "image": "mya3czh3-screenshot-from-2026-12-30-14-08-27.png",
+          "href": "sumo"
+        }
+      },
+      "sections": {},
+      "eyebrow": {
+        "et": "LegoMind",
+        "en": "LegoMind",
+        "ru": "LegoMind"
+      },
+      "lead": {
+        "et": "Siit saab leida lingid asjadele, millega oleme veel tegelenud",
+        "en": "Here you can find links to other things we have been working on.",
+        "ru": "Здесь вы найдете ссылки на то, чем мы еще занимались."
+      }
     }
   ],
   "socials": {
@@ -469,14 +529,10 @@ window.LM = {
           "Projekt"
         ],
         "en": [
-          "Researcher",
-          "strategy planner",
-          "designer"
+          "Project"
         ],
         "ru": [
-          "Исследователь",
-          "стратег",
-          "дизайнер"
+          "Проект"
         ]
       }
     },
