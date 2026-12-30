@@ -25,7 +25,7 @@ window.LM_UI = {
       "imgAlt": "LegoMind tiim FLL Unearthed eelvoorul medalitega",
       "tag2": "LÕUNA-EESTI MEISTER",
       "badge": "TARTU · FLL · ROBOTEX · WRO",
-      "season": "FLL UNEARTHED · 2025/2026"
+      "season": "FLL BIOGLOW · 2026/2027"
     },
     "stats": [
       "HOOAEGA",
@@ -69,57 +69,8 @@ window.LM_UI = {
       "recent": "Hiljutised postitused",
       "scores": "Robotimängu punktid"
     },
-    "unearthed": {
-      "eyebrow": "FLL 2026",
-      "title": "Kuhu minna <span class=\"grad\">tahad?</span>",
-      "lead": "Siit leiad infot nii meie roboti kui ka projekti kohta.",
-      "karlTag": "// 01 PROJEKT",
-      "karlDesc": "Arheoloogide uusim kolleeg ei küsi kohvipause ega kurda poriste saabaste üle. 21. sajandi nutikas väljakaevamisrobot.",
-      "karlCta": "Vaata projekti",
-      "karlAlt": "Kaevur-Karli 3D mudel",
-      "turboTag": "// 02 ROBOT",
-      "turboDesc": "Kompaktne, kergesti vahetatavate lisadega ja Spike Prime ajuga.",
-      "turboCta": "Vaata robotit",
-      "turboAlt": "Robot Tartu Turbo võistlusväljakul"
-    },
-    "karl": {
-      "eyebrow": "Projekt · FLL Unearthed",
-      "lead": "Arheoloogide uusim kolleeg ei küsi kohvipause ega kurda poriste saabaste üle. KAEVUR-KARL on 21. sajandi nutikas väljakaevamisrobot.",
-      "problem": "Probleem",
-      "problemTitle": "Proovikaevandid (šurfid) on …",
-      "solution": "Lahendus",
-      "solutionTitle": "Nutikas väljakaevamisrobot: Kaevur-Karl",
-      "experts": "Eksperdid räägivad!",
-      "expertsTitle": "Mida arvavad eksperdid"
-    },
     "turbo": {
-      "eyebrow": "Robot · FLL Unearthed",
-      "lead": "Tartu Turbo on kompaktne. Tal on kergesti vahetatavad lisad. Ajuks on Spike Prime aju.",
-      "build": "Ehitus",
-      "buildTitle": "Kompaktne ja moodulaarne",
-      "program": "Programm",
-      "programTitle": "Otse ja täpselt",
-      "runs": "Väljasõidud",
-      "total": "KOKKU",
-      "specs": [
-        [
-          "2 + 2",
-          "VÄIKEST + SUURT MOOTORIT"
-        ],
-        [
-          "Spike Prime",
-          "AJU"
-        ],
-        [
-          "Güro",
-          "VÄLJASÕITUDEL"
-        ],
-        [
-          "My Blocks",
-          "+ KOMMENTAARID"
-        ]
-      ],
-      "alt": "Tartu Turbo robot"
+      "total": "KOKKU"
     },
     "comps": {
       "eyebrow": "Võistlused",
@@ -184,7 +135,7 @@ window.LM_UI = {
       "imgAlt": "Team LegoMind with medals at the FLL Unearthed qualifier",
       "tag2": "SOUTH ESTONIA CHAMPION",
       "badge": "TARTU · FLL · ROBOTEX · WRO",
-      "season": "FLL UNEARTHED · 2025/2026"
+      "season": "FLL BIOGLOW · 2026/2027"
     },
     "stats": [
       "SEASONS",
@@ -228,57 +179,8 @@ window.LM_UI = {
       "recent": "Recent posts",
       "scores": "Robot Game points"
     },
-    "unearthed": {
-      "eyebrow": "FLL 2026",
-      "title": "Where do you <span class=\"grad\">want to go?</span>",
-      "lead": "Here you’ll find information about both our robot and our project.",
-      "karlTag": "// 01 PROJECT",
-      "karlDesc": "Archaeologists’ newest colleague never asks for coffee breaks or complains about muddy boots. A smart 21st-century excavation robot.",
-      "karlCta": "View project",
-      "karlAlt": "3D model of Kaevur-Karl",
-      "turboTag": "// 02 ROBOT",
-      "turboDesc": "Compact, with easily swappable attachments and a Spike Prime brain.",
-      "turboCta": "View robot",
-      "turboAlt": "Robot Tartu Turbo on the competition field"
-    },
-    "karl": {
-      "eyebrow": "Project · FLL Unearthed",
-      "lead": "Archaeologists’ newest colleague never asks for coffee breaks or complains about muddy boots. KAEVUR-KARL is a smart 21st-century excavation robot.",
-      "problem": "Problem",
-      "problemTitle": "Archaeological test pits are …",
-      "solution": "Solution",
-      "solutionTitle": "A smart excavation robot: Kaevur-Karl",
-      "experts": "The experts speak!",
-      "expertsTitle": "What the experts think"
-    },
     "turbo": {
-      "eyebrow": "Robot · FLL Unearthed",
-      "lead": "Tartu Turbo is compact. It has easily swappable attachments. Its brain is a Spike Prime hub.",
-      "build": "Build",
-      "buildTitle": "Compact and modular",
-      "program": "Program",
-      "programTitle": "Straight and precise",
-      "runs": "Runs",
-      "total": "TOTAL",
-      "specs": [
-        [
-          "2 + 2",
-          "SMALL + LARGE MOTORS"
-        ],
-        [
-          "Spike Prime",
-          "BRAIN"
-        ],
-        [
-          "Gyro",
-          "ON RUNS"
-        ],
-        [
-          "My Blocks",
-          "+ COMMENTS"
-        ]
-      ],
-      "alt": "Tartu Turbo robot"
+      "total": "TOTAL"
     },
     "comps": {
       "eyebrow": "Competitions",
@@ -343,7 +245,7 @@ window.LM_UI = {
       "imgAlt": "Команда LegoMind с медалями на отборочном туре FLL Unearthed",
       "tag2": "ЧЕМПИОН ЮЖНОЙ ЭСТОНИИ",
       "badge": "TARTU · FLL · ROBOTEX · WRO",
-      "season": "FLL UNEARTHED · 2025/2026"
+      "season": "FLL BIOGLOW · 2026/2027"
     },
     "stats": [
       "СЕЗОНОВ",
@@ -387,57 +289,8 @@ window.LM_UI = {
       "recent": "Последние записи",
       "scores": "Очки в игре роботов"
     },
-    "unearthed": {
-      "eyebrow": "FLL 2026",
-      "title": "Куда ты <span class=\"grad\">хочешь пойти?</span>",
-      "lead": "Здесь вы найдёте информацию о нашем роботе и о нашем проекте.",
-      "karlTag": "// 01 ПРОЕКТ",
-      "karlDesc": "Новый коллега археологов не просит перерывов на кофе и не жалуется на грязные сапоги. Умный робот для раскопок XXI века.",
-      "karlCta": "Смотреть проект",
-      "karlAlt": "3D-модель Kaevur-Karl",
-      "turboTag": "// 02 РОБОТ",
-      "turboDesc": "Компактный, с легко заменяемыми насадками и «мозгом» Spike Prime.",
-      "turboCta": "Смотреть робота",
-      "turboAlt": "Робот Tartu Turbo на соревновательном поле"
-    },
-    "karl": {
-      "eyebrow": "Проект · FLL Unearthed",
-      "lead": "Новый коллега археологов не просит перерывов на кофе и не жалуется на грязные сапоги. KAEVUR-KARL — умный робот для раскопок XXI века.",
-      "problem": "Проблема",
-      "problemTitle": "Пробные раскопы (шурфы) …",
-      "solution": "Решение",
-      "solutionTitle": "Умный робот для раскопок: Kaevur-Karl",
-      "experts": "Говорят эксперты!",
-      "expertsTitle": "Что думают эксперты"
-    },
     "turbo": {
-      "eyebrow": "Робот · FLL Unearthed",
-      "lead": "Tartu Turbo — компактный робот с легко заменяемыми насадками. Его «мозг» — Spike Prime.",
-      "build": "Конструкция",
-      "buildTitle": "Компактный и модульный",
-      "program": "Программа",
-      "programTitle": "Прямо и точно",
-      "runs": "Заезды",
-      "total": "ИТОГО",
-      "specs": [
-        [
-          "2 + 2",
-          "МАЛЕНЬКИХ + БОЛЬШИХ МОТОРА"
-        ],
-        [
-          "Spike Prime",
-          "«МОЗГ»"
-        ],
-        [
-          "Гироскоп",
-          "В ЗАЕЗДАХ"
-        ],
-        [
-          "My Blocks",
-          "+ КОММЕНТАРИИ"
-        ]
-      ],
-      "alt": "Робот Tartu Turbo"
+      "total": "ИТОГО"
     },
     "comps": {
       "eyebrow": "Соревнования",

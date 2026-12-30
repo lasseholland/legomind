@@ -192,13 +192,7 @@ window.makePages = (D, UI, lang) => {
     },
 
     unearthed() {
-      const record = (D.pages || []).find(p => p.slug === 'unearthed');
-      if (record) return pages.cmsPage(record, true);
-      const T = U.unearthed;
-      return `<section class="page wrap">${head(T.eyebrow, T.title, T.lead)}<div class="choose">
-        <a href="${R('unearthed/kaevur-karl')}" class="card hover hud choice light reveal"><div class="choice-img"><img src="${IMG('64d0afa2.png')}" alt="${T.karlAlt}"></div><div class="choice-body"><span class="mono">${T.karlTag}</span><h2>Kaevur-Karl</h2><p>${T.karlDesc}</p><span class="link-arrow">${T.karlCta} ${I.arrow}</span></div></a>
-        <a href="${R('unearthed/tartu-turbo')}" class="card hover hud choice reveal"><div class="choice-img"><img src="${IMG('e5db9a81.jpg')}" alt="${T.turboAlt}"></div><div class="choice-body"><span class="mono">${T.turboTag}</span><h2>Tartu Turbo</h2><p>${T.turboDesc}</p><span class="link-arrow">${T.turboCta} ${I.arrow}</span></div></a>
-      </div></section>`;
+      return pages.cmsPage(D.pages.find(p => p.slug === 'unearthed'), true);
     },
 
     cmsPage(record, isUnearthed = false) {
@@ -215,7 +209,7 @@ window.makePages = (D, UI, lang) => {
       const r = subpage('unearthed/kaevur-karl');
       const list = (v) => [].concat(L(v) || []);
       return `<section class="page wrap">
-        <a href="${R('unearthed')}" class="back reveal">${I.back} FLL Unearthed</a>
+        <a href="${R('unearthed')}" class="back reveal">${I.back} ${U.nav.unearthed}</a>
         <div style="margin-top:28px">${head(L(r.eyebrow), L(r.title), L(r.lead))}</div>
 
         <div class="split">
@@ -245,7 +239,7 @@ window.makePages = (D, UI, lang) => {
       const r = subpage('unearthed/tartu-turbo');
       const runs = Object.values(r.runs || {}).map(x => [x.label, Number(x.points) || 0]);
       return `<section class="page wrap">
-        <a href="${R('unearthed')}" class="back reveal">${I.back} FLL Unearthed</a>
+        <a href="${R('unearthed')}" class="back reveal">${I.back} ${U.nav.unearthed}</a>
         <div style="margin-top:28px">${head(L(r.eyebrow), L(r.title), L(r.lead))}</div>
         <div class="split">
           <div class="media-frame reveal" style="background:var(--bg-2)"><img src="${IMG(r.image || 'e5db9a81.jpg')}" alt="${esc(L(r.alt) || '')}"></div>

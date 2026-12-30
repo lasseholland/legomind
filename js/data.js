@@ -78,9 +78,9 @@ window.LM = {
       "slug": "unearthed/kaevur-karl",
       "template": "karl",
       "navTitle": {
-        "et": "Kaevur-Karl",
-        "en": "Kaevur-Karl",
-        "ru": "Kaevur-Karl"
+        "et": "RIG",
+        "en": "RIG",
+        "ru": "RIG"
       },
       "eyebrow": {
         "et": "Projekt · FLL Bioglow",
