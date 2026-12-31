@@ -3,7 +3,7 @@
   if (location.protocol !== 'https:') return;
   let head, staged = new Map();
   const api = async (url, options) => {
-    const r = await fetch('/api/repo' + url, options), j = await r.json().catch(() => ({ error: 'Logi uuesti sisse' }));
+    const r = await fetch('/api/repo' + url, options), j = await r.json().catch(() => ({ error: 'HTTP ' + r.status + ' ' + (options?.method || 'GET') }));
     if (!r.ok || j.error) throw new Error(j.error || r.status);
     return j;
   };
