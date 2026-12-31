@@ -19,13 +19,7 @@ async function signedIn(request, env) {
 
 export async function onRequest({ request, env }) {
   const user = await signedIn(request, env);
-  if (!user) {
-    // temporary: shows why the login was refused
-    const jwt = request.headers.get('Cf-Access-Jwt-Assertion');
-    let c = {};
-    try { c = part(jwt.split('.')[1]); } catch {}
-    return reply(403, { error: 'Pole sisse logitud', token: !!jwt, iss: c.iss, aud: c.aud, TEAM_DOMAIN: env.TEAM_DOMAIN || null, ACCESS_AUD: env.ACCESS_AUD || null });
-  }
+  if (!user) return reply(403, { error: 'Pole sisse logitud' });
   const branch = env.BRANCH || 'main';
   const gh = async (path, body, method = body ? 'POST' : 'GET', raw) => {
     const r = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/${path}`, {
