@@ -49,9 +49,9 @@ window.LM = {
         },
         "turbo": {
           "title": {
-            "et": "Tartu Turbo 2.0",
-            "en": "Tartu Turbo 2.0",
-            "ru": "Tartu Turbo 2.0"
+            "et": "Mesilane",
+            "en": "Honey bee",
+            "ru": "Медоносные пчёлы"
           },
           "description": {
             "et": "Meie FLL-roboti ehitus ja programmeerimine.",
