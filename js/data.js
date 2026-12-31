@@ -174,9 +174,9 @@ window.LM = {
         "ru": "Робот · FLL Bioglow"
       },
       "title": {
-        "et": "Tartu <span class=\"grad\">Turbo 2.0</span>",
-        "en": "Tartu <span class=\"grad\">Turbo 2.0</span>",
-        "ru": "Tartu <span class=\"grad\">Turbo 2.0</span>"
+        "et": "Mesilane",
+        "en": "Honey bee",
+        "ru": "Медоносные пчёлы"
       },
       "lead": {
         "et": "Tartu Turbo 2.0 on kompaktne. Tal on kergesti vahetatavad lisad. Ajuks on Spike Prime aju.",
