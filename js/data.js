@@ -179,15 +179,15 @@ window.LM = {
         "ru": "Медоносные пчёлы"
       },
       "lead": {
-        "et": "Tartu Turbo 2.0 on kompaktne. Tal on kergesti vahetatavad lisad. Ajuks on Spike Prime aju.",
-        "en": "Tartu Turbo 2.0 is compact. It has easily swappable attachments. Its brain is a Spike Prime hub.",
-        "ru": "Tartu Turbo 2.0 — компактный робот с легко заменяемыми насадками. Его «мозг» — Spike Prime."
+        "et": "Mesilane on kompaktne. Tal on kergesti vahetatavad lisad. Ajuks on Spike Prime aju.",
+        "en": "The Bee is compact. It has easily replaceable attachments. The brain is the Spike Prime brain.",
+        "ru": "Пчела компактна. У нее легко заменяемые дополнительные детали. Мозг — это мозг Spike Prime."
       },
       "image": "e5db9a81.jpg",
       "alt": {
-        "et": "Tartu Turbo 2.0 robot",
-        "en": "Tartu Turbo 2.0 robot",
-        "ru": "Робот Tartu Turbo 2.0"
+        "et": "Robot Mesilane",
+        "en": "Robot Bee",
+        "ru": "Робот-пчела"
       },
       "buildEyebrow": {
         "et": "Ehitus",
